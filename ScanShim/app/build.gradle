@@ -1,0 +1,9 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'ru.shim.scanime'
+    compileSdk 34
+    defaultConfig { applicationId 'ru.shim.scanime'; minSdk 26; targetSdk 28; versionCode 5; versionName "1.4" }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+    // targetSdk 28 выбран намеренно (терминалы на Android 9), программа не для Google Play
+    lint { checkReleaseBuilds false }
+}
